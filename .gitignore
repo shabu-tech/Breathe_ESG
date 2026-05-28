@@ -1,0 +1,7 @@
+node_modules/
+dist/
+data/
+*.log
+preview-home.png
+.env
+.DS_Store
